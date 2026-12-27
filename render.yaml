@@ -29,13 +29,13 @@ services:
       - key: ORDER_STEP_SECONDS
         value: "15"
       - key: CORS_ORIGINS
-        value: "*"
+        value: "https://twiggy-genie-frontend-x3q232.freebuff.site"
       - key: GEMINI_API_KEY
         sync: false
       - key: GEMINI_MODEL
         value: "gemini-3.5-flash-lite"
       - key: MCP_BASE_URL
-        value: "https://twiggy-backend.onrender.com"
+        value: "https://twiggy-backend-a2kb.onrender.com"
 
 databases:
   - name: twiggy-db

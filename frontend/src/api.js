@@ -48,7 +48,7 @@ export async function api(path, { method = "GET", body, auth = true } = {}) {
       body: body !== undefined ? JSON.stringify(body) : undefined,
     });
   } catch {
-    throw new ApiError("Cannot reach the server. Is the backend running on port 8000?", "NETWORK", 0);
+    throw new ApiError("Cannot reach the server. Check your connection and try again.", "NETWORK", 0);
   }
   let data = null;
   try {
@@ -75,7 +75,7 @@ export async function streamChat({ message, sessionId, onEvent }) {
       body: JSON.stringify({ message, session_id: sessionId || null }),
     });
   } catch {
-    throw new ApiError("Cannot reach the server. Is the backend running on port 8000?", "NETWORK", 0);
+    throw new ApiError("Cannot reach the server. Check your connection and try again.", "NETWORK", 0);
   }
   if (!response.ok) {
     let data = null;
